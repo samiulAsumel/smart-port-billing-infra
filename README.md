@@ -683,3 +683,7 @@ Building production-grade Linux infrastructure, one script at a time.
 ---
 
 *1,457 lines of Bash across 7 scripts. 143 lines of reference config. Built to pass RHCSA EX200 and hold up in production.*
+
+## Author
+
+Designed & developed by [samiulAsumel](https://github.com/samiulAsumel) · Built with Claude Code
